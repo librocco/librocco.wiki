@@ -8,7 +8,7 @@ The fields that make up a book are as follows:
 * Price 🔟
 * Year #️⃣
 * Publisher 📜
-* NoLongerAvailable ☯
+* Discontinued ☯
 
 Legend:
 🔟 Decimal
